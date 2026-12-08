@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name="Robot">
+    <link name="base">
+        <inertial>
+            <mass value="0"/>
+            <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/>
+        </inertial>
+    </link>
+    <link name="base_plate">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <cylinder radius="0.27500000" length="0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg1_act">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.22500000"/>
+            <geometry>
+                <cylinder radius="0.01000000" length="0.45000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg1_mount">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg1_tip">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg2_act">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.22500000"/>
+            <geometry>
+                <cylinder radius="0.01000000" length="0.45000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg2_mount">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg2_tip">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg3_act">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.22500000"/>
+            <geometry>
+                <cylinder radius="0.01000000" length="0.45000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg3_mount">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg3_tip">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg4_act">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.22500000"/>
+            <geometry>
+                <cylinder radius="0.01000000" length="0.45000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg4_mount">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg4_tip">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg5_act">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.22500000"/>
+            <geometry>
+                <cylinder radius="0.01000000" length="0.45000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg5_mount">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg5_tip">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg6_act">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.22500000"/>
+            <geometry>
+                <cylinder radius="0.01000000" length="0.45000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg6_mount">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="leg6_tip">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <box size="0.02000000 0.02000000 0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <link name="plat_pitch">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+    </link>
+    <link name="plat_roll">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+    </link>
+    <link name="plat_yaw">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+    </link>
+    <link name="top_plate">
+        <inertial>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+            <mass value="1.00000000"/>
+            <inertia ixx="1.00000000" ixy="0.00000000" ixz="0.00000000" iyy="1.00000000" iyz="0.00000000" izz="1.00000000"/>
+        </inertial>
+        <visual>
+            <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.01000000"/>
+            <geometry>
+                <cylinder radius="0.19800000" length="0.02000000"/>
+            </geometry>
+            <material name="">
+                <color rgba="0.50000000 0.50000000 0.50000000 1.00000000"/>
+            </material>
+        </visual>
+    </link>
+    <joint name="base_fix" type="fixed">
+        <parent link="base"/>
+        <child link="base_plate"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="height" type="prismatic">
+        <parent link="plat_roll"/>
+        <child link="top_plate"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.35000000"/>
+        <axis xyz="0.00000000 0.00000000 1.00000000"/>
+        <limit lower="-0.50000000" upper="0.50000000" effort="0" velocity="0"/>
+    </joint>
+    <joint name="j_leg1_act" type="prismatic">
+        <parent link="leg1_mount"/>
+        <child link="leg1_act"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+        <axis xyz="0.00000000 0.00000000 1.00000000"/>
+        <limit lower="-0.50000000" upper="0.50000000" effort="0" velocity="0"/>
+    </joint>
+    <joint name="j_leg1_mount" type="fixed">
+        <parent link="base_plate"/>
+        <child link="leg1_mount"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.25000000 0.00000000 0.02000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg1_tip" type="fixed">
+        <parent link="leg1_act"/>
+        <child link="leg1_tip"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="-0.09411543  0.09000000  0.35000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg2_act" type="prismatic">
+        <parent link="leg2_mount"/>
+        <child link="leg2_act"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+        <axis xyz="0.00000000 0.00000000 1.00000000"/>
+        <limit lower="-0.50000000" upper="0.50000000" effort="0" velocity="0"/>
+    </joint>
+    <joint name="j_leg2_mount" type="fixed">
+        <parent link="base_plate"/>
+        <child link="leg2_mount"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.12500000 0.21650635 0.02000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg2_tip" type="fixed">
+        <parent link="leg2_act"/>
+        <child link="leg2_tip"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="-0.12500000 -0.03650635  0.35000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg3_act" type="prismatic">
+        <parent link="leg3_mount"/>
+        <child link="leg3_act"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+        <axis xyz="0.00000000 0.00000000 1.00000000"/>
+        <limit lower="-0.50000000" upper="0.50000000" effort="0" velocity="0"/>
+    </joint>
+    <joint name="j_leg3_mount" type="fixed">
+        <parent link="base_plate"/>
+        <child link="leg3_mount"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="-0.12500000  0.21650635  0.02000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg3_tip" type="fixed">
+        <parent link="leg3_act"/>
+        <child link="leg3_tip"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="-0.03088457 -0.12650635  0.35000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg4_act" type="prismatic">
+        <parent link="leg4_mount"/>
+        <child link="leg4_act"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+        <axis xyz="0.00000000 0.00000000 1.00000000"/>
+        <limit lower="-0.50000000" upper="0.50000000" effort="0" velocity="0"/>
+    </joint>
+    <joint name="j_leg4_mount" type="fixed">
+        <parent link="base_plate"/>
+        <child link="leg4_mount"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="-0.25000000  0.00000000  0.02000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg4_tip" type="fixed">
+        <parent link="leg4_act"/>
+        <child link="leg4_tip"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.09411543 -0.09000000  0.35000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg5_act" type="prismatic">
+        <parent link="leg5_mount"/>
+        <child link="leg5_act"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+        <axis xyz="0.00000000 0.00000000 1.00000000"/>
+        <limit lower="-0.50000000" upper="0.50000000" effort="0" velocity="0"/>
+    </joint>
+    <joint name="j_leg5_mount" type="fixed">
+        <parent link="base_plate"/>
+        <child link="leg5_mount"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="-0.12500000 -0.21650635  0.02000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg5_tip" type="fixed">
+        <parent link="leg5_act"/>
+        <child link="leg5_tip"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.12500000 0.03650635 0.35000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg6_act" type="prismatic">
+        <parent link="leg6_mount"/>
+        <child link="leg6_act"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+        <axis xyz="0.00000000 0.00000000 1.00000000"/>
+        <limit lower="-0.50000000" upper="0.50000000" effort="0" velocity="0"/>
+    </joint>
+    <joint name="j_leg6_mount" type="fixed">
+        <parent link="base_plate"/>
+        <child link="leg6_mount"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.12500000 -0.21650635  0.02000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="j_leg6_tip" type="fixed">
+        <parent link="leg6_act"/>
+        <child link="leg6_tip"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.03088457 0.12650635 0.35000000"/>
+        <axis xyz="100"/>
+    </joint>
+    <joint name="pitch" type="revolute">
+        <parent link="plat_yaw"/>
+        <child link="plat_pitch"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+        <axis xyz="0.00000000 1.00000000 0.00000000"/>
+        <limit lower="-3.14159265" upper="3.14159265" effort="0" velocity="0"/>
+    </joint>
+    <joint name="roll" type="revolute">
+        <parent link="plat_pitch"/>
+        <child link="plat_roll"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.00000000"/>
+        <axis xyz="1.00000000 0.00000000 0.00000000"/>
+        <limit lower="-3.14159265" upper="3.14159265" effort="0" velocity="0"/>
+    </joint>
+    <joint name="yaw" type="revolute">
+        <parent link="base_plate"/>
+        <child link="plat_yaw"/>
+        <origin rpy="0.00000000 0.00000000 0.00000000" xyz="0.00000000 0.00000000 0.02000000"/>
+        <axis xyz="0.00000000 0.00000000 1.00000000"/>
+        <limit lower="-3.14159265" upper="3.14159265" effort="0" velocity="0"/>
+    </joint>
+</robot>

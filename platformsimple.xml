@@ -1,0 +1,1146 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="12/27/25||23:08:43" using="Simscape Multibody Link Version 7.4" from="SolidWorks 31.5.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="platformsimple" uid="platformsimple" version="657">
+<AssemblyFile name="platformsimple.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Actuator Tube-3" uid="Actuator Tube-3" entityUid="Actuator Tube*:*Default">
+<Transform>
+<Rotation>0.94289736089635867 0.058645768537778392 0.32787991802990207 -0.22305656784182243 0.84223098914609718 0.49080824001295364 -0.24736680124323165 -0.53591756339440855 0.80721870077946756</Rotation>
+<Translation>-0.2591198692197158 0.23186674393201667 -0.043533315728953213</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Tube-4" uid="Actuator Tube-4" entityUid="Actuator Tube*:*Default">
+<Transform>
+<Rotation>-0.091963754343479198 -0.20777840799148684 0.97384331442977812 -0.21453521663396169 0.95915422247551652 0.18438497317082755 -0.97237714324786095 -0.19196695205141673 -0.13278320906356231</Rotation>
+<Translation>-0.19711529225488306 0.25867957979911943 -0.11136458374414415</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Tube-5" uid="Actuator Tube-5" entityUid="Actuator Tube*:*Default">
+<Transform>
+<Rotation>-0.12348016942008147 0.17217290076627981 0.97729685357199048 0.16159184958259551 0.97517761107296208 -0.15138263113880127 -0.97910199770425543 0.13923045321967209 -0.14823683411278349</Rotation>
+<Translation>-0.067232340214843256 0.26235406327228539 -0.027875972365616605</Translation>
+</Transform>
+</Instance>
+<Instance name="Hexapod Base-1" uid="Hexapod Base-1" grounded="true" entityUid="Hexapod Base*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.14946754773427529 0.031226333501033425 0.057657277700286613</Translation>
+</Transform>
+<VisualProperties>
+<Ambient r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.89803921568627454" g="0.91764705882352937" b="0.92941176470588238" a="1"/>
+<Specular r="0.44901960784313727" g="0.45882352941176469" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.60000002384185791</Shininess>
+</VisualProperties>
+</Instance>
+<Instance name="Actuator Cylinder-3" uid="Actuator Cylinder-3" entityUid="Actuator Cylinder*:*Default">
+<Transform>
+<Rotation>0.94289736089512655 0.058645768537777795 0.32787991803344535 -0.2230565678436662 0.8422309891460974 0.4908082400121152 -0.24736680124626545 -0.53591756339440821 0.80721870077853797</Rotation>
+<Translation>-0.25386494374314439 0.30733444079015865 -0.091553947522860557</Translation>
+</Transform>
+</Instance>
+<Instance name="Hexapod Top Ring-1" uid="Hexapod Top Ring-1" entityUid="Hexapod Top Ring*:*Default">
+<Transform>
+<Rotation>0.71483060325988501 0 0.69929765382354103 0 -1 0 0.69929765382354103 0 -0.71483060325988501</Rotation>
+<Translation>-0.17932808019118301 0.33952865339192223 -0.0056667026384167717</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Cylinder-1" uid="Actuator Cylinder-1" entityUid="Actuator Cylinder*:*Default">
+<Transform>
+<Rotation>-0.87345162229264717 -0.47865979941483999 0.089258388616912737 -0.4861098168281871 0.86774885521422884 -0.10348512094819041 -0.027919697305111499 -0.13377862571629434 -0.9906178727460202</Rotation>
+<Translation>-0.21687357232863952 0.30658625695703901 0.1121175525154918</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Cylinder-2" uid="Actuator Cylinder-2" entityUid="Actuator Cylinder*:*Default">
+<Transform>
+<Rotation>-0.31259751136758829 -0.030502555687997555 -0.94939580259409784 0.1077367484518879 0.99189613065020343 -0.067341361986300238 0.94375610669272225 -0.12333555893437989 -0.30677801580709624</Rotation>
+<Translation>-0.26584595198635963 0.30294625884125437 0.087303321357020569</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Cylinder-4" uid="Actuator Cylinder-4" entityUid="Actuator Cylinder*:*Default">
+<Transform>
+<Rotation>-0.31449354221378822 -0.20777840799148764 0.92624075978027831 -0.25133407840169592 0.95915422247551618 0.12982433724598108 -0.915382429883704 -0.19196695205141681 -0.35386960363994896</Rotation>
+<Translation>-0.20691259663309788 0.30390625158894002 -0.12041633593527153</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Cylinder-5" uid="Actuator Cylinder-5" entityUid="Actuator Cylinder*:*Default">
+<Transform>
+<Rotation>0.81920929166735568 0.17217290076627975 0.5470398785167262 -0.063255041443154469 0.97517761107296208 -0.21219666961113123 -0.56999555803347668 0.13923045321967303 0.80976536399030441</Rotation>
+<Translation>-0.059979022566917117 0.30343644583526269 -0.022010457531561254</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Cylinder-6" uid="Actuator Cylinder-6" entityUid="Actuator Cylinder*:*Default">
+<Transform>
+<Rotation>-0.1061003677786789 -0.055148239565955451 0.99282495115201697 -0.31138426459416868 0.9500840448316854 0.019497372115571517 -0.94434239114866481 -0.30708138893303244 -0.11797656059820472</Rotation>
+<Translation>-0.056622347714938036 0.30417218919745642 0.03436120260861688</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Tube-2" uid="Actuator Tube-2" entityUid="Actuator Tube*:*Default">
+<Transform>
+<Rotation>-0.9918856376049443 -0.03050255568799792 -0.1234199173939667 -0.014801570923491934 0.9918961306502031 -0.12618628887225455 0.126268742811631 -0.12333555893437959 -0.98429901172921752</Rotation>
+<Translation>-0.26471556927769968 0.2661879541817358 0.091873967325455247</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Tube-1" uid="Actuator Tube-1" entityUid="Actuator Tube*:*Default">
+<Transform>
+<Rotation>0.28233768415912225 -0.47865979941483866 -0.83136648268246305 0.2963994839539732 0.86774885521422918 -0.39894770357305331 0.912377541380476 -0.13377862571629609 0.38687271974898541</Rotation>
+<Translation>-0.17888536172526709 0.23771850097875974 0.12273471864089633</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-2" uid="Ball Joint Revolve-2" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>-0.030502555687998173 -0.94235782014848424 0.33321364453079877 0.99189613065020332 0.01259743015817753 0.12642535645417413 -0.12333555893437921 0.3343696211655699 0.93433682167831622</Rotation>
+<Translation>-0.26674028691913176 0.33202865339191834 0.083687122769064579</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-5" uid="Ball Joint Revolve-5" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>0.17217290076628006 -0.81920929166735923 0.54703987851672042 0.97517761107296219 0.063255041443156357 -0.21219666961113054 0.13923045321967256 0.56999555803347113 0.80976536399030818</Rotation>
+<Translation>-0.054930913116449785 0.33202865339192195 -0.01792822064316045</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-11" uid="Ball Joint Revolve-11" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>0.207778407991487 0.95137089934574959 -0.227423712595198 -0.9591542224755164 0.24378255402248605 0.1435034628908354 0.19196695205141664 0.18831749316601917 0.96316416621869583</Rotation>
+<Translation>-0.14946754773427529 0.038726333501033987 -0.067342722299713248</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-7" uid="Ball Joint Revolve-7" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>0.47865979941483899 0.84317311584022925 0.24483441986049526 -0.86774885521422951 0.41181745654531249 0.27824145406273326 0.13377862571629465 -0.34563778614154578 0.92878296716328224</Rotation>
+<Translation>-0.069119096523456283 0.038726333501032675 0.1534128330901573</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-8" uid="Ball Joint Revolve-8" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>0.055148239565955125 0.8578764226537744 0.51088816303329887 -0.95008404483168518 -0.11227688562321984 0.2910914095452064 0.30708138893303305 -0.5014398711804966 0.80886282901456552</Rotation>
+<Translation>-0.041214372261219226 0.038726333501032349 0.120157277700285</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-3" uid="Ball Socket 3D-3" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>-4.5408522509484753e-16 0.31583577798609141 -0.94881387075860157 1 6.2549772535118818e-16 -2.7036985049019291e-16 5.0808844586760828e-16 -0.94881387075860157 -0.31583577798609141</Rotation>
+<Translation>-0.26674028691912821 0.33202865339192222 0.083687122769060693</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-5" uid="Ball Socket 3D-5" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>-1.4177542504090323e-15 0.41893575779601261 -0.90801587587435972 1 -3.604903342003678e-16 -1.7276972610580979e-15 -1.0511251078566575e-15 -0.90801587587435972 -0.41893575779601261</Rotation>
+<Translation>-0.2130046595554069 0.33202865339192222 -0.12604480696942125</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-4" uid="Ball Joint Revolve-4" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>-0.20777840799148725 -0.95137089934575003 -0.22742371259519545 0.95915422247551652 -0.24378255402248591 0.14350346289083579 -0.19196695205141642 -0.18831749316601673 0.96316416621869638</Rotation>
+<Translation>-0.21300465955540829 0.33202865339192217 -0.12604480696941905</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-6" uid="Ball Joint Revolve-6" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>-0.055148239565955472 -0.3597070473752832 -0.93143411562027933 0.95008404483168507 -0.30580314681335924 0.061844507883172264 -0.30708138893303299 -0.88153007632615854 0.35861643172525781</Rotation>
+<Translation>-0.058239294099011851 0.33202865339192145 0.025357576285100349</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-1" uid="Ball Joint Revolve-1" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>-0.47865979941483838 -0.84317311584022991 0.24483441986049448 0.86774885521422973 -0.41181745654531215 0.27824145406273237 -0.1337786257162944 0.34563778614154461 0.92878296716328268</Rotation>
+<Translation>-0.23090787764748258 0.33202865339192023 0.10819516320949005</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-3" uid="Ball Joint Revolve-3" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>0.058645768537777747 -0.94289736089636034 0.32787991802989713 0.84223098914609751 0.2230565678418191 0.49080824001295476 -0.53591756339440833 0.24736680124322774 0.80721870077946878</Rotation>
+<Translation>-0.25214544980961673 0.33202865339192222 -0.10726705048158464</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator Tube-6" uid="Actuator Tube-6" entityUid="Actuator Tube*:*Default">
+<Transform>
+<Rotation>0.85787642265377528 -0.055148239565954556 0.5108881630332972 -0.11227688562322009 0.95008404483168485 0.29109140954520696 -0.50143987118049493 -0.30708138893303372 0.8088628290145663</Rotation>
+<Translation>-0.053860966558483936 0.25659960666183435 0.049737373590161733</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-9" uid="Ball Joint Revolve-9" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>0.030502555687997521 0.94235782014848413 0.33321364453079921 -0.9918961306502031 -0.012597430158178368 0.1264253564541743 0.12333555893437961 -0.33436962116557034 0.934336821678316</Rotation>
+<Translation>-0.25772072320732803 0.03872633350103119 0.12015727770028717</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-10" uid="Ball Joint Revolve-10" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>-0.058645768537777969 0.94289736089636023 0.32787991802989763 -0.84223098914609729 -0.22305656784181971 0.49080824001295498 0.53591756339440866 -0.24736680124322796 0.80721870077946878</Rotation>
+<Translation>-0.27256851686079914 0.038726333501033661 0.079363299908652596</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Joint Revolve-12" uid="Ball Joint Revolve-12" entityUid="Ball Joint Revolve*:*Default">
+<Transform>
+<Rotation>-0.17217290076627992 0.81920929166735434 0.54703987851672764 -0.97517761107296219 -0.063255041443154761 -0.21219666961113054 -0.13923045321967192 -0.56999555803347823 0.8097653639903033</Rotation>
+<Translation>-0.10671502981856655 0.038726333501033716 -0.059804299897951808</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-1" uid="Ball Socket 3D-1" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>-1.4136092678293477e-15 0.3646375772434628 -0.93114952465327383 1 -3.4516684180587397e-16 -1.6533006010430622e-15 -9.2425746629311422e-16 -0.93114952465327383 -0.3646375772434628</Rotation>
+<Translation>-0.058239294099009159 0.33202865339192222 0.025357576285096651</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-2" uid="Ball Socket 3D-2" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>-1.2689678331136823e-15 0.85721911753550539 0.51495182738936818 1 1.5238335458282043e-15 0 -8.467783519794033e-16 0.51495182738936818 -0.85721911753550539</Rotation>
+<Translation>-0.23090787764748119 0.33202865339192222 0.10819516320948681</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-4" uid="Ball Socket 3D-4" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>-6.0846196171349766e-16 0.68023362582273117 -0.73299537126782788 1 8.7243512102462848e-16 0 6.2556852690615349e-16 -0.73299537126782788 -0.68023362582273117</Rotation>
+<Translation>-0.25214544980961578 0.33202865339192222 -0.107267050481587</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-8" uid="Ball Socket 3D-8" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>0 -0.15290574446372432 0.98824077699212265 -1 0 0 0 -0.98824077699212265 -0.15290574446372432</Rotation>
+<Translation>-0.14946754773427526 0.038726333501033425 -0.067342722299713415</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-9" uid="Ball Socket 3D-9" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>0 -0.091751561897576217 0.99578192938482035 -1.0000000000000002 0 0 0 -0.99578192938482035 -0.091751561897576203</Rotation>
+<Translation>-0.27256851686079908 0.038726333501033432 0.079363299908652873</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-10" uid="Ball Socket 3D-10" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>0 -0.59302535452783267 0.80518378578256167 -1 0 0 0 -0.80518378578256178 -0.59302535452783267</Rotation>
+<Translation>-0.041214372261219254 0.038726333501033425 0.12015727770028459</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-7" uid="Ball Socket 3D-7" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>0 -0.68054405563005316 0.73270716411578718 -1 -1.3877787807814457e-16 0 1.6826817716975029e-16 -0.73270716411578718 -0.68054405563005327</Rotation>
+<Translation>-0.10671502981856659 0.038726333501033425 -0.059804299897951926</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-11" uid="Ball Socket 3D-11" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>0 -0.95685904090860863 0.29055253540703718 -1 0 -1.198007449697891e-16 1.2533377113932429e-16 -0.29055253540703718 -0.95685904090860863</Rotation>
+<Translation>-0.25772072320732786 0.038726333501033425 0.12015727770028665</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-6" uid="Ball Socket 3D-6" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>0 0.69710707027353747 -0.71696703729993438 1 0 0 0 -0.71696703729993438 -0.69710707027353747</Rotation>
+<Translation>-0.054930913116447301 0.33202865339192222 -0.017928220643163757</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball Socket 3D-12" uid="Ball Socket 3D-12" entityUid="Ball Socket 3D*:*Default">
+<Transform>
+<Rotation>0 -0.74177324637332565 0.67065076676671131 -0.99999999999999989 0 0 0 -0.6706507667667112 -0.74177324637332542</Rotation>
+<Translation>-0.069119096523456713 0.038726333501033425 0.15341283309015691</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric1">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Cylinder-1</Uid>
+</InstancePath>
+<Position>0 -0.17999999999999999 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Tube-1</Uid>
+</InstancePath>
+<Position>0 -0.18999999999999995 0</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Cylinder-2</Uid>
+</InstancePath>
+<Position>0 -0.1800000000000001 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Tube-2</Uid>
+</InstancePath>
+<Position>0 -0.19000000000000006 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Cylinder-3</Uid>
+</InstancePath>
+<Position>0 -0.17999999999999999 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Tube-3</Uid>
+</InstancePath>
+<Position>0 -0.18999999999999997 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric4">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Cylinder-4</Uid>
+</InstancePath>
+<Position>0 -0.17999999999999999 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Tube-4</Uid>
+</InstancePath>
+<Position>0 -0.19000000000000009 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric5">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Cylinder-5</Uid>
+</InstancePath>
+<Position>0 -0.18000000000000002 0</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Tube-5</Uid>
+</InstancePath>
+<Position>0 -0.19 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric6">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Cylinder-6</Uid>
+</InstancePath>
+<Position>0 -0.1800000000000001 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator Tube-6</Uid>
+</InstancePath>
+<Position>0 -0.19 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident2">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Cylinder-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-1</Uid>
+</InstancePath>
+<Position>-0.029320000000000013 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident3">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Cylinder-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-2</Uid>
+</InstancePath>
+<Position>-0.029320000000000068 0 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident4">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Cylinder-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-3</Uid>
+</InstancePath>
+<Position>-0.029320000000000068 0 0</Position>
+<Axis>1 0 1.1102230246251565e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident5">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Cylinder-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-4</Uid>
+</InstancePath>
+<Position>-0.029320000000000013 0 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident6">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Cylinder-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-5</Uid>
+</InstancePath>
+<Position>-0.029320000000000013 0 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident8">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Cylinder-6</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-6</Uid>
+</InstancePath>
+<Position>-0.029320000000000013 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident11">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Tube-5</Uid>
+</InstancePath>
+<Position>0 -0.19999999999999996 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-12</Uid>
+</InstancePath>
+<Position>-0.029320000000000013 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident12">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Tube-4</Uid>
+</InstancePath>
+<Position>0 -0.20000000000000007 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-11</Uid>
+</InstancePath>
+<Position>-0.029320000000000013 0 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident14">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Tube-3</Uid>
+</InstancePath>
+<Position>0 -0.19999999999999996 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-10</Uid>
+</InstancePath>
+<Position>-0.029320000000000013 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident15">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Tube-2</Uid>
+</InstancePath>
+<Position>0 -0.20000000000000007 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-9</Uid>
+</InstancePath>
+<Position>-0.029320000000000006 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident16">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Tube-1</Uid>
+</InstancePath>
+<Position>0 -0.19999999999999993 0</Position>
+<Axis>0 -0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-7</Uid>
+</InstancePath>
+<Position>-0.029320000000000013 0 0</Position>
+<Axis>1.0000000000000002 -2.2204460492503131e-16 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident17">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Actuator Tube-6</Uid>
+</InstancePath>
+<Position>0 -0.20000000000000001 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Joint Revolve-8</Uid>
+</InstancePath>
+<Position>-0.02932000000000002 0 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric7">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-12</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-7</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric8">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-11</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-8</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric9">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-10</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-9</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric10">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-9</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-11</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric11">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-7</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-12</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric12">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-8</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-10</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric13">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-6</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric14">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric15">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric16">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric17">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric18">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Joint Revolve-6</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>Ball Socket 3D-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident18">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Base-1</Uid>
+</InstancePath>
+<Position>0.042752517915708693 -0.010000000000000002 -0.11746157759823854</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-7</Uid>
+</InstancePath>
+<Position>0.017500000000000002 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident19">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Base-1</Uid>
+</InstancePath>
+<Position>0 -0.010000000000000002 -0.12500000000000003</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-8</Uid>
+</InstancePath>
+<Position>0.017500000000000005 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident20">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Base-1</Uid>
+</InstancePath>
+<Position>-0.1231009691265238 -0.010000000000000002 0.02170602220836626</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-9</Uid>
+</InstancePath>
+<Position>0.017500000000000012 0 0</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident21">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Base-1</Uid>
+</InstancePath>
+<Position>-0.10825317547305258 -0.010000000000000002 0.062500000000000042</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-11</Uid>
+</InstancePath>
+<Position>0.017500000000000005 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident22">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Base-1</Uid>
+</InstancePath>
+<Position>0.080348451210818572 -0.010000000000000002 0.095755555389870295</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-12</Uid>
+</InstancePath>
+<Position>0.017500000000000002 0 0</Position>
+<Axis>-0.99999999999999989 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident23">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Base-1</Uid>
+</InstancePath>
+<Position>0.10825317547305603 -0.010000000000000002 0.062499999999997974</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-10</Uid>
+</InstancePath>
+<Position>0.017500000000000009 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident32">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Top Ring-1</Uid>
+</InstancePath>
+<Position>0 -0.010000000000000009 -0.125</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-3</Uid>
+</InstancePath>
+<Position>0.017500000000000016 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident33">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Top Ring-1</Uid>
+</InstancePath>
+<Position>0.042752517915708679 -0.010000000000000009 -0.11746157759823851</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-2</Uid>
+</InstancePath>
+<Position>0.017500000000000016 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident34">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Top Ring-1</Uid>
+</InstancePath>
+<Position>0.10825317547305766 -0.010000000000000009 0.062499999999999042</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-1</Uid>
+</InstancePath>
+<Position>0.017500000000000016 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident35">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Top Ring-1</Uid>
+</InstancePath>
+<Position>0.08034845121082014 -0.010000000000000009 0.095755555389871377</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-6</Uid>
+</InstancePath>
+<Position>0.017500000000000016 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident36">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Top Ring-1</Uid>
+</InstancePath>
+<Position>-0.10825317547305266 -0.010000000000000009 0.062500000000001915</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-5</Uid>
+</InstancePath>
+<Position>0.017500000000000016 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident37">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Top Ring-1</Uid>
+</InstancePath>
+<Position>-0.12310096912652388 -0.010000000000000009 0.021706022208368106</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Ball Socket 3D-4</Uid>
+</InstancePath>
+<Position>0.017500000000000016 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="LimitDistance3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Tube-2</Uid>
+</InstancePath>
+<Position>0 -0.19000000000000006 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Cylinder-2</Uid>
+</InstancePath>
+<Position>0 -0.1800000000000001 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="LimitDistance4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Tube-3</Uid>
+</InstancePath>
+<Position>0 -0.18999999999999997 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Cylinder-3</Uid>
+</InstancePath>
+<Position>0 -0.17999999999999999 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="LimitDistance5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Cylinder-4</Uid>
+</InstancePath>
+<Position>0 -0.17999999999999999 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Tube-4</Uid>
+</InstancePath>
+<Position>0 -0.19000000000000009 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="LimitDistance6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Tube-1</Uid>
+</InstancePath>
+<Position>0 -0.18999999999999995 0</Position>
+<Axis>0 0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Cylinder-1</Uid>
+</InstancePath>
+<Position>0 -0.17999999999999999 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="LimitDistance7">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Cylinder-5</Uid>
+</InstancePath>
+<Position>0 -0.18000000000000002 0</Position>
+<Axis>0 -0.99999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Tube-5</Uid>
+</InstancePath>
+<Position>0 -0.19 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="LimitDistance8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Tube-6</Uid>
+</InstancePath>
+<Position>0 -0.19 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator Cylinder-6</Uid>
+</InstancePath>
+<Position>0 -0.1800000000000001 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident38">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Hexapod Top Ring-1</Uid>
+</InstancePath>
+<Position>0 -0.020000000000000018 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>platformsimple</Uid>
+</InstancePath>
+<Position>-0.16146125991998203 0.36495224803799675 0.086100645128583356</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric19">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Hexapod Top Ring-1</Uid>
+</InstancePath>
+<Position>0 -0.020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>platformsimple</Uid>
+</InstancePath>
+<Position>-0.13177921575852833 0.36495224803799675 0.05362024712613403</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric30">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Hexapod Top Ring-1</Uid>
+</InstancePath>
+<Position>0.088031781118461758 -0.025423594646074521 -0.099254222851065818</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>platformsimple</Uid>
+</InstancePath>
+<Position>-0.18580851416006006 0.36495224803799675 0.12684367135634944</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Actuator Cylinder" uid="Actuator Cylinder*:*Default" version="294">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Actuator Cylinder.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.63197201459586938</Mass>
+<CenterOfMass>0 -0.090416435081517782 0</CenterOfMass>
+<Inertia>0.0017158451767541993 4.5717645073918852e-05 0.0017158451767541993 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Actuator Cylinder_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89803921568627454" g="0.89803921568627454" b="0.89803921568627454" a="1"/>
+<Diffuse r="0.89803921568627454" g="0.89803921568627454" b="0.89803921568627454" a="1"/>
+<Specular r="0.62862744027493045" g="0.62862744027493045" b="0.62862744027493045" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.30000001192092896</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Actuator Tube" uid="Actuator Tube*:*Default" version="299">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Actuator Tube.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.055134951070500815</Mass>
+<CenterOfMass>0 -0.10730769230769235 0</CenterOfMass>
+<Inertia>0.00020987056595209294 9.7143542636140128e-06 0.00020987056595209294 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Actuator Tube_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="1" g="1" b="1" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.5</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Ball Joint Revolve" uid="Ball Joint Revolve*:*Default" version="303">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Ball Joint Revolve.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.11525564966781858</Mass>
+<CenterOfMass>-0.010431431311361053 0 0</CenterOfMass>
+<Inertia>6.4933175571844662e-06 2.109174033360566e-05 2.109174033360566e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Ball Joint Revolve_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.6470588235294118" g="0.51764705882352935" b="0" a="1"/>
+<Diffuse r="0.6470588235294118" g="0.51764705882352935" b="0" a="1"/>
+<Specular r="0.45294116875704599" g="0.36235293500563676" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.30000001192092896</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Ball Socket 3D" uid="Ball Socket 3D*:*Default" version="309">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Ball Socket 3D.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.038285552943723204</Mass>
+<CenterOfMass>0.007322852961473481 0 0</CenterOfMass>
+<Inertia>7.1649453778924021e-06 5.3716624432362875e-06 5.3716624432362875e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Ball Socket 3D_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.48862745098039212" g="0.48862745098039212" b="0.48862745098039212" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.050000000000000003</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Hexapod Base" uid="Hexapod Base*:*Default" version="317">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Hexapod Base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>3.6611728085853281</Mass>
+<CenterOfMass>0 -0.010212858384013968 0</CenterOfMass>
+<Inertia>0.020363088348419094 0.040482430275498846 0.020363088348419087 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Hexapod Base_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.8666666666666667" g="0.8666666666666667" b="0.8901960784313725" a="1"/>
+<Diffuse r="0.8666666666666667" g="0.8666666666666667" b="0.8901960784313725" a="1"/>
+<Specular r="0.8666666666666667" g="0.8666666666666667" b="0.8901960784313725" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.31</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Hexapod Top Ring" uid="Hexapod Top Ring*:*Default" version="340">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Hexapod Top Ring.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>3.6611728085853392</Mass>
+<CenterOfMass>0 -0.010212858384013953 -5.5227770385073625e-16</CenterOfMass>
+<Inertia>0.020363088348419309 0.040482430275498991 0.020363088348419017 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Hexapod Top Ring_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89803921568627454" g="0.92156862745098034" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.89803921568627454" g="0.92156862745098034" b="0.92941176470588238" a="1"/>
+<Specular r="0.44901960784313727" g="0.46078431372549017" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
